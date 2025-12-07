@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "question": "What is the capital of France?",
+      "options": ["Paris", "Rome", "Berlin", "Madrid"],
+      "answer": "Paris"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Venus", "Mars", "Jupiter"],
+      "answer": "Mars"
+    },
+    {
+      "question": "What is 5 + 7?",
+      "options": ["10", "11", "12", "13"],
+      "answer": "12"
+    },
+    {
+      "question": "Which animal is known as the King of the Jungle?",
+      "options": ["Tiger", "Lion", "Elephant", "Bear"],
+      "answer": "Lion"
+    },
+    {
+      "question": "What do bees collect from flowers?",
+      "options": ["Water", "Nectar", "Leaves", "Seeds"],
+      "answer": "Nectar"
+    },
+    {
+      "question": "Which shape has three sides?",
+      "options": ["Square", "Triangle", "Circle", "Pentagon"],
+      "answer": "Triangle"
+    },
+    {
+      "question": "What gas do plants release during photosynthesis?",
+      "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+      "answer": "Oxygen"
+    },
+    {
+      "question": "Which ocean is the largest?",
+      "options": ["Atlantic", "Arctic", "Indian", "Pacific"],
+      "answer": "Pacific"
+    },
+    {
+      "question": "Which number is the smallest?",
+      "options": ["8", "3", "5", "9"],
+      "answer": "3"
+    },
+    {
+      "question": "Which instrument has keys, pedals, and strings?",
+      "options": ["Guitar", "Piano", "Drum", "Flute"],
+      "answer": "Piano"
+    },
+    {
+      "question": "How many continents are there on Earth?",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7"
+    },
+    {
+      "question": "What is H2O?",
+      "options": ["Hydrogen", "Water", "Oxygen", "Salt"],
+      "answer": "Water"
+    },
+    {
+      "question": "What color do you get when you mix blue and yellow?",
+      "options": ["Purple", "Green", "Orange", "Pink"],
+      "answer": "Green"
+    },
+    {
+      "question": "Which month has 28 or 29 days?",
+      "options": ["January", "February", "March", "April"],
+      "answer": "February"
+    },
+    {
+      "question": "Which animal can live both on land and in water?",
+      "options": ["Dog", "Cat", "Frog", "Monkey"],
+      "answer": "Frog"
+    },
+    {
+      "question": "What do we call a baby cat?",
+      "options": ["Puppy", "Kitten", "Calf", "Cub"],
+      "answer": "Kitten"
+    },
+    {
+      "question": "Which fruit is said to keep the doctor away?",
+      "options": ["Apple", "Banana", "Orange", "Grape"],
+      "answer": "Apple"
+    },
+    {
+      "question": "Which direction does the sun rise in?",
+      "options": ["North", "South", "East", "West"],
+      "answer": "East"
+    },
+    {
+      "question": "What is the largest mammal?",
+      "options": ["Elephant", "Blue Whale", "Rhino", "Giraffe"],
+      "answer": "Blue Whale"
+    },
+    {
+      "question": "What is the opposite of 'hot'?",
+      "options": ["Warm", "Cold", "Cool", "Freeze"],
+      "answer": "Cold"
+    },
+    {
+      "question": "What do cows drink?",
+      "options": ["Milk", "Water", "Juice", "Soda"],
+      "answer": "Water"
+    },
+    {
+      "question": "Which planet is closest to the sun?",
+      "options": ["Venus", "Earth", "Mercury", "Mars"],
+      "answer": "Mercury"
+    },
+    {
+      "question": "Which organ pumps blood through the body?",
+      "options": ["Brain", "Heart", "Lungs", "Kidney"],
+      "answer": "Heart"
+    },
+    {
+      "question": "What is the square root of 16?",
+      "options": ["2", "3", "4", "5"],
+      "answer": "4"
+    },
+    {
+      "question": "Which animal has the longest neck?",
+      "options": ["Elephant", "Leopard", "Giraffe", "Horse"],
+      "answer": "Giraffe"
+    },
+    {
+      "question": "What do you call frozen water?",
+      "options": ["Gas", "Ice", "Steam", "Snow"],
+      "answer": "Ice"
+    },
+    {
+      "question": "How many legs does a spider have?",
+      "options": ["6", "8", "10", "12"],
+      "answer": "8"
+    },
+    {
+      "question": "Which shape has four equal sides?",
+      "options": ["Rectangle", "Square", "Triangle", "Pentagon"],
+      "answer": "Square"
+    },
+    {
+      "question": "How many days are in a year?",
+      "options": ["300", "356", "365", "366"],
+      "answer": "365"
+    },
+    {
+      "question": "Which sense helps you smell?",
+      "options": ["Eyes", "Nose", "Ears", "Hands"],
+      "answer": "Nose"
+    },
+    {
+      "question": "Which continent is the largest?",
+      "options": ["Africa", "Asia", "Europe", "Australia"],
+      "answer": "Asia"
+    },
+    {
+      "question": "Which bird cannot fly?",
+      "options": ["Eagle", "Penguin", "Crow", "Sparrow"],
+      "answer": "Penguin"
+    },
+    {
+      "question": "What is the boiling point of water?",
+      "options": ["50°C", "75°C", "100°C", "150°C"],
+      "answer": "100°C"
+    },
+    {
+      "question": "Which color is made by mixing red and blue?",
+      "options": ["Orange", "Purple", "Green", "Brown"],
+      "answer": "Purple"
+    },
+    {
+      "question": "Which month has 31 days?",
+      "options": ["June", "April", "September", "July"],
+      "answer": "July"
+    },
+    {
+      "question": "What is the fastest land animal?",
+      "options": ["Lion", "Cheetah", "Wolf", "Tiger"],
+      "answer": "Cheetah"
+    },
+    {
+      "question": "How many colors are in a rainbow?",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7"
+    },
+    {
+      "question": "Which shape has no corners?",
+      "options": ["Square", "Triangle", "Circle", "Hexagon"],
+      "answer": "Circle"
+    },
+    {
+      "question": "Which metal is commonly used to make coins?",
+      "options": ["Gold", "Copper", "Silver", "Lead"],
+      "answer": "Copper"
+    },
+    {
+      "question": "What tool is used to measure temperature?",
+      "options": ["Ruler", "Thermometer", "Stopwatch", "Scale"],
+      "answer": "Thermometer"
+    },
+    {
+      "question": "Which animal barks?",
+      "options": ["Cat", "Cow", "Dog", "Goat"],
+      "answer": "Dog"
+    },
+    {
+      "question": "Which part of the plant makes food?",
+      "options": ["Root", "Stem", "Leaf", "Flower"],
+      "answer": "Leaf"
+    },
+    {
+      "question": "What is 9 × 3?",
+      "options": ["18", "27", "36", "30"],
+      "answer": "27"
+    },
+    {
+      "question": "Which sea creature has eight arms?",
+      "options": ["Shark", "Crab", "Octopus", "Dolphin"],
+      "answer": "Octopus"
+    },
+    {
+      "question": "Which organ helps you breathe?",
+      "options": ["Heart", "Liver", "Lungs", "Brain"],
+      "answer": "Lungs"
+    },
+    {
+      "question": "What is the opposite of 'big'?",
+      "options": ["Long", "Small", "Short", "Tiny"],
+      "answer": "Small"
+    },
+    {
+      "question": "Which fruit has a peel?",
+      "options": ["Apple", "Banana", "Grape", "Strawberry"],
+      "answer": "Banana"
+    },
+    {
+      "question": "Where do fish live?",
+      "options": ["Desert", "Forest", "Water", "Mountains"],
+      "answer": "Water"
+    },
+    {
+      "question": "Which planet do humans live on?",
+      "options": ["Mars", "Venus", "Saturn", "Earth"],
+      "answer": "Earth"
+    },
+    {
+      "question": "What do plants need to grow?",
+      "options": ["Rock", "Light", "Plastic", "Metal"],
+      "answer": "Light"
+    }
+  ]
+}
